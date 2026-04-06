@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOB APPLICATION TRACKER</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="home">
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#Reminder">Reminder</a></li>
+            <li><a href="#status">Status</a></li>
+
+            <div class="search">
+                <form action="">
+                    <input type="text" placeholder="Search...">
+                    <button type="submit">Go</button>
+                </form>
+            </div>
+        </ul>
+
+    </nav>
+    <!-- <h1>JOB APPLICATION TRACKER</h1> -->
+<section id="home" ><img width="1500px" height="300px" src="Tracking job applications on a laptop.png"
+        alt="Job application tracking illustration"></section>
+    
+    <section id="about">
+        <h3>ABOUT</h3>
+        <p>A **job application tracker** is a tool that helps you organize and manage all the jobs you apply for in one
+            place. Instead of remembering details manually, you can record important information like the company name, job
+            role, date of application, job link, and the current status (such as applied, interview, or rejected). It makes
+            your job search more structured by allowing you to track progress, set reminders for follow-ups, and avoid
+            missing opportunities. Job application trackers can be created using spreadsheets, apps, or websites, and they
+            are especially useful for students and freshers to stay organized and increase their chances of getting hired.
+        </p>
+    </section>
+
+    <section class="reminder-section" id="Reminder">
+        <div class="reminder-header">
+            <h2>✨ Interview Reminders 🔔</h2>
+            <button class="add-reminder-btn">+ Add reminder</button>
+        </div>
+
+        <div class="filter-row">
+            <input type="text" placeholder="Search by role or company...">
+            <select>
+                <option>All statuses</option>
+                <option>Scheduled</option>
+                <option>Completed</option>
+            </select>
+            <select>
+                <option>All types</option>
+                <option>Internship</option>
+                <option>Full-time</option>
+            </select>
+            <button class="add-job">+ Add job</button>
+        </div>
+
+        <h3 class="reminder-subheader">Upcoming Interviews</h3>
+
+        <div class="reminders-list">
+            <div class="reminder-card">
+                <div class="reminder-date">
+                    <div class="date-month">Apr 28</div>
+                    <div class="date-day">28</div>
+                    <div class="date-dayname">Monday</div>
+                </div>
+                <div class="reminder-content">
+                    <div class="reminder-company">
+                        <img src="razo.png" alt="Razorpay" class="company-logo">
+                        <div>
+                            <div class="reminder-job">Data Science Intern</div>
+                            <div class="reminder-company-name">🔗 Razorpay · Remote</div>
+                        </div>
+                    </div>
+                    <div class="reminder-meta">
+                        <span class="badge">Internship</span>
+                        <span>Mar 18</span>
+                        <span>Applied via Unstop</span>
+                    </div>
+                </div>
+                <div class="reminder-actions">
+                    <div class="reminder-time">10:00 AM</div>
+                    <span class="interview-badge first">1st Interview</span>
+                    <div class="toggle-wrapper">
+                        <span>ON</span>
+                        <input type="checkbox" class="toggle" checked>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reminder-card">
+                <div class="reminder-date orange">
+                    <div class="date-month">Apr 30</div>
+                    <div class="date-day">30</div>
+                    <div class="date-dayname">Wednesday</div>
+                </div>
+                <div class="reminder-content">
+                    <div class="reminder-company">
+                        <img src="spotify.png" alt="Spotify" class="company-logo">
+                        <div>
+                            <div class="reminder-job">Frontend Intern</div>
+                            <div class="reminder-company-name">🎵 Spotify · Marketceler</div>
+                        </div>
+                    </div>
+                    <div class="reminder-meta">
+                        <span class="badge">Internship</span>
+                        <span>Bangalore</span>
+                        <span>Mar 10</span>
+                        <span>Applied via Mar 10</span>
+                    </div>
+                </div>
+                <div class="reminder-actions">
+                    <div class="reminder-time">2:00 PM</div>
+                    <span class="interview-badge second">2nd Interview</span>
+                    <div class="toggle-wrapper">
+                        <span>ON</span>
+                        <input type="checkbox" class="toggle" checked>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reminder-card">
+                <div class="reminder-date blue">
+                    <div class="date-month">May 3</div>
+                    <div class="date-day">3</div>
+                    <div class="date-dayname">Friday</div>
+                </div>
+                <div class="reminder-content">
+                    <div class="reminder-company">
+                        <img src="amazon-.png" alt="Amazon" class="company-logo">
+                        <div>
+                            <div class="reminder-job">Software Engineering Intern</div>
+                            <div class="reminder-company-name">📦 amazon · Hyderabad</div>
+                        </div>
+                    </div>
+                    <div class="reminder-meta">
+                        <span class="badge">Internship</span>
+                        <span>Feb 28</span>
+                        <span>Applied via Mar 28</span>
+                    </div>
+                </div>
+                <div class="reminder-actions">
+                    <div class="reminder-time">11:00 AM</div>
+                    <span class="interview-badge final">Final Interview</span>
+                    <div class="toggle-wrapper">
+                        <span>ON</span>
+                        <input type="checkbox" class="toggle" checked>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reminders-count">3 interviews tracked</div>
+    </section>
+
+    <section class="apps-section" id="status">
+        <div class="section-header">
+            <h2>Applications</h2>
+            <span>4 applications tracked</span>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card total">
+                <strong>4</strong>
+                <small>Total</small>
+            </div>
+            <div class="stat-card">
+                <strong>1</strong>
+                <small>Interviews</small>
+            </div>
+            <div class="stat-card">
+                <strong>0</strong>
+                <small>Offers</small>
+            </div>
+            <div class="stat-card">
+                <strong>1</strong>
+                <small>Rejected</small>
+            </div>
+        </div>
+
+        <div class="filter-row">
+            <input type="text" placeholder="Search by role or company...">
+            <select>
+                <option>All statuses</option>
+                <option>Applied</option>
+                <option>Interview</option>
+                <option>Rejected</option>
+            </select>
+            <select>
+                <option>All types</option>
+                <option>Internship</option>
+                <option>Full-time</option>
+            </select>
+            <button class="add-job">+ Add job</button>
+        </div>
+
+        <div class="app-list">
+            <div class="app-card">
+                <div class="app-card__top">
+                    <div class="app-title">
+                        <div class="app-icon">R</div>
+                        <div>
+                            <div class="app-name">Data Science Intern</div>
+                            <div class="app-subtitle">Razorpay · Remote</div>
+                        </div>
+                    </div>
+                    <div class="status-pill">Applied</div>
+                </div>
+                <div class="app-card__meta">
+                    <span class="badge">Internship</span>
+                    <span>Mar 18</span>
+                    <span>Applied via Unstop</span>
+                </div>
+                <div class="app-card__actions">
+                    <button class="btn-small btn-edit">Edit</button>
+                    <button class="btn-small btn-danger">×</button>
+                </div>
+            </div>
+
+            <div class="app-card">
+                <div class="app-card__top">
+                    <div class="app-title">
+                        <div class="app-icon">S</div>
+                        <div>
+                            <div class="app-name">Frontend Intern</div>
+                            <div class="app-subtitle">Swiggy · Bangalore</div>
+                        </div>
+                    </div>
+                    <div class="status-pill">Interview</div>
+                </div>
+                <div class="app-card__meta">
+                    <span class="badge">Internship</span>
+                    <span>Mar 10</span>
+                    <span>Round 2 scheduled for Apr 3</span>
+                </div>
+                <div class="app-card__actions">
+                    <button class="btn-small btn-edit">Edit</button>
+                    <button class="btn-small btn-danger">×</button>
+                </div>
+            </div>
+
+            <div class="app-card">
+                <div class="app-card__top">
+                    <div class="app-title">
+                        <div class="app-icon">M</div>
+                        <div>
+                            <div class="app-name">SWE Intern</div>
+                            <div class="app-subtitle">Microsoft · Hyderabad</div>
+                        </div>
+                    </div>
+                    <div class="status-pill">Rejected</div>
+                </div>
+                <div class="app-card__meta">
+                    <span class="badge">Internship</span>
+                    <span>Feb 28</span>
+                    <span>OA cleared but no further response</span>
+                </div>
+                <div class="app-card__actions">
+                    <button class="btn-small btn-edit">Edit</button>
+                    <button class="btn-small btn-danger">×</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
